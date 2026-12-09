@@ -24,6 +24,8 @@
                 "other"
             ],
             "requestDomains": [
+                "cfd",
+                "top",
                 "criteo.com",
                 "2mdn.net",
                 "2xbpub.com",
@@ -5125,8 +5127,18 @@
                 "ingangupbelt.com",
                 "fqxcrzj9r7kotjuvh84iyqjrir5917.cfd",
                 "giftedbelt.com",
-                "cfd",
-                "top"
+                "bubblygrain.biz",
+                "snowdahlia.pro",
+                "beacon.wikia-services.com",
+                "coolaspen.tech",
+                "coolaspen.pro",
+                "coolaspen.me",
+                "fabulousbreeze.com",
+                "sandsnow.info",
+                "trailwind.biz",
+                "drizzleplanet.com",
+                "zestybass.com",
+                "perfectalto.com"
             ]
         }
     }
