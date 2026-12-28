@@ -29,7 +29,8 @@
         ".*\\/\\/[0-9a-fA-F]{10}\\.[0-9a-fA-F]{10}\\.com\\/.*",
         ".*\\/\\/.*\\.google\\..*\\/ads\\/.*",
         ".*showads\\.js",
-        "ad-block-detect"
+        "ad-block-detect",
+        ":\\/\\/\\d+\\.stg\\.(?:[a-zA-Z0-9-]+\\.)*[a-zA-Z0-9-]+"
     ],
     "remote_rules": [
         "https://raw.githubusercontent.com/jkrejcha/AdmiraList/refs/heads/master/AdmiraList.txt"
